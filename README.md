@@ -1,41 +1,94 @@
-# Esteban Gabrielloni · Finance Automation & AI
+# Spendly
 
-Trabajo en controles y aprobaciones de pagos. Diseño flujos que aplican reglas de validación, señalan excepciones y reducen la revisión manual en procesos financieros.
+Spendly es una aplicación web progresiva e instalable (PWA) de arquitectura **zero-build** (HTML5, CSS3 y Vanilla ES6+ nativo) para gestionar tus finanzas personales y gastos mensuales: control de presupuesto, categorías visuales y coloridas, escáner de comprobantes (PDF / Imágenes con OCR), detección inteligente de gastos recurrentes, gráficos de evolución interactivos y exportación de datos segura a CSV y JSON.
 
-[Portfolio](https://esteban2507.github.io/portfolio/) · [CV](https://esteban2507.github.io/CV-Esteban/) · [LinkedIn](https://www.linkedin.com/in/egabrielloni) · [English](README_EN.md)
+No requiere servidor ni procesos de compilación (Webpack, Vite o Babel): todos tus datos se procesan y almacenan de forma 100% privada en tu propio dispositivo mediante una capa asíncrona de **IndexedDB** con migración automática y respaldo en `localStorage`.
 
-## Casos destacados
+---
 
-| Caso | Proceso y resultado |
-| --- | --- |
-| [Control de pagos](pages/Proyecto1.html) | Power BI, Power Query y DAX cruzan reportes y señalan diferencias. Las verificaciones que antes hacía de forma visual me llevaron aproximadamente un 60% menos de tiempo. |
-| [Agente de conciliación de facturas](pages/agente-conciliacion-facturas-detalle.html) | Un agente de Copilot Studio coordina la preparación de reportes y la conciliación. Los flujos registran las coincidencias y las excepciones para revisión humana. |
-| [Validación contable con VBA](pages/Proyecto3.html) | Excel y VBA aplican verificaciones repetibles al cruce de reportes y marcan diferencias para revisión. |
+## 📁 Estructura del Proyecto
 
-Las fichas financieras describen el proceso con diagramas conceptuales. El agente es un caso de estudio anonimizado. La biblioteca de proyectos contiene otras fichas de datos, controles y automatización.
+El código está organizado de manera modular mediante **ES Modules nativos** con flujo de dependencias unidireccional:
 
-## Demos interactivas
-
-Las tres demos tienen interfaz en español y usan una clave API del visitante. Al ejecutar una consulta, la información que ingreses se envía al proveedor de IA que elijas. Usá datos sintéticos o públicos.
-
-| Proyecto | Ficha | Demo |
-| --- | --- | --- |
-| Explorador de Datos con IA | [Ficha](pages/explorador-datos-detalle.html) | [Abrir demo](pages/explorador-datos.html) |
-| Generador de Reportes Ejecutivos | [Ficha](pages/generador-reportes-detalle.html) | [Abrir demo](pages/generador-reportes.html) |
-| Auditor de Facturas con IA | [Ficha](pages/auditor-facturas-detalle.html) | [Abrir demo](pages/auditor-facturas.html) |
-
-## Desarrollo local
-
-La portada y las fichas usan HTML, CSS y JavaScript nativo. GitHub Pages sirve los archivos estáticos directamente. Las demos de IA cargan sus dependencias desde una CDN.
-
-```sh
-python3 -m http.server 8000
+```text
+spendly/
+├── index.html              # Estructura semántica, carga únicamente js/app.js como módulo ES
+├── manifest.webmanifest    # Configuración PWA (nombre, tema #00e5bc, iconos e instalación)
+├── sw.js                   # Service Worker PWA (APP_CACHE: spendly-v10, VENDOR_CACHE: spendly-vendor-v1)
+├── README.md               # Documentación y guía del proyecto
+├── .github/
+│   └── workflows/
+│       └── test.yml        # CI automatizado con node --test en cada push/PR
+├── tests/
+│   ├── state.test.mjs      # Tests unitarios para parseAmount, sanitizeState y sanitización CSV
+│   ├── recurring.test.mjs  # Tests para automatización y detección de recurrentes
+│   └── parser.test.mjs     # Tests para parser heurístico de tickets y comprobantes
+├── css/
+│   └── styles.css          # Estilos modernos, paleta cromática viva, componentes y modo oscuro
+├── js/
+│   ├── app.js              # Orquestador principal (arranque, navegación de pestañas y mes, registro SW)
+│   ├── core/
+│   │   ├── state.js        # Estado central, constantes, utilidades, exportación segura CSV/JSON
+│   │   ├── storage.js      # Capa asíncrona IndexedDB con fallback y migración de localStorage
+│   │   ├── recurring.js    # Motor de detección y aplicación de gastos recurrentes
+│   │   └── chart.js        # Motor de visualización SVG y gráfico de evolución histórica
+│   ├── scanner/
+│   │   ├── parser.js       # Funciones puras con heurísticas de extracción (fecha, importe, comercio)
+│   │   └── scanner.js      # Integración con PDF.js y Tesseract.js (versión fijada y verificación offline)
+│   ├── ui/
+│   │   ├── toast.js        # Notificaciones flotantes (toast)
+│   │   └── theme.js        # Gestor de temas dinámicos (Claro / Oscuro / Sistema)
+│   └── views/
+│       ├── summary.js      # Vista Dashboard: Hero card, desglose de categorías y evolución
+│       ├── movements.js    # Vista Movimientos: Formulario, chips de categoría y lista de gastos
+│       ├── recurring.js    # Vista Recurrentes: Sugerencias y administración de reglas fijas
+│       └── settings.js     # Vista Ajustes: Presupuesto, divisa, copias de seguridad y cuenta
+└── assets/
+    ├── brand/              # Logotipo de cabecera oficial Spendly
+    │   └── spendly-header-logo.png
+    └── icons/              # Iconos oficiales para Android, iOS y navegadores
+        ├── app-icon-512.png
+        ├── icon-180.png
+        ├── icon-192.png
+        └── icon-512.png
 ```
 
-Abrí `http://localhost:8000/` para recorrer el sitio. El libro de firmas de Contact guarda los mensajes en el navegador con `localStorage`.
+---
 
-- `index.html` y `Estilo.css` definen la portada y sus estilos compartidos.
-- `pages/` contiene las fichas de proyectos y las demos.
-- `guestbook.js` administra el libro de firmas local.
-- `carrusel.html` conserva la vista alternativa de proyectos.
-- `sitemap.xml` y `robots.txt` definen las rutas públicas para buscadores.
+## 🔒 Seguridad y Exportación CSV
+
+- **Prevención de Inyección CSV (OWASP):** La exportación de datos en `js/core/state.js` sanitiza automáticamente celdas de texto que comiencen por `=`, `+`, `-`, `@`, `\t` o `\r` anteponiendo un apóstrofe `'`, mientras respeta números negativos en columnas numéricas.
+- **Escape de comillas:** Todas las comillas dobles se duplican y las cadenas se encierran entre comillas.
+- **Codificación:** Se incluye la marca de orden de bytes UTF-8 (`\uFEFF`) para compatibilidad directa con Microsoft Excel y hojas de cálculo.
+- **Renderizado seguro:** No se utiliza `innerHTML` para datos controlados por el usuario, evitando vulnerabilidades XSS.
+
+---
+
+## ⚡ Service Worker y Modo Offline
+
+- **`APP_CACHE` (`spendly-v10`):** Almacena todo el shell de la aplicación (HTML, CSS, módulos ES y assets).
+- **`VENDOR_CACHE` (`spendly-vendor-v1`):** Caché independiente con estrategia *Cache-first* para librerías pesadas (Tesseract.js OCR, binarios WASM y datos de entrenamiento de idiomas), evitando re-descargas en futuras actualizaciones del código fuente.
+- **Navegación resiliente:** Las solicitudes de navegación SPA cuentan con fallback automático a `./index.html`.
+
+---
+
+## 🧪 Pruebas Unitarias
+
+El proyecto incluye tests unitarios nativos utilizando `node:test` y `node:assert/strict` (sin dependencias npm):
+
+```bash
+node --test tests/*.test.mjs
+```
+
+Se ejecutan de manera automática en GitHub Actions ante cada push o pull request (`.github/workflows/test.yml`).
+
+---
+
+## 🌐 Publicación en GitHub Pages
+
+1. Sube los cambios a tu repositorio en GitHub:
+   ```bash
+   git push origin main
+   ```
+2. En GitHub, ve a **Settings → Pages** y selecciona la rama `main` en la raíz `/ (root)`.
+3. Tu aplicación estará disponible en `https://<tu-usuario>.github.io/Spendly/`.

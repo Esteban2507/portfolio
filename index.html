@@ -1,361 +1,401 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Esteban Gabrielloni | Finance Automation &amp; AI</title>
-  <meta name="description" content="Esteban Gabrielloni builds finance workflows that strengthen payment controls, simplify invoice reconciliation and surface exceptions using automation, analytics and AI.">
-  <meta name="theme-color" content="#0B1220">
-  <link rel="canonical" href="https://esteban2507.github.io/portfolio/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Esteban Gabrielloni | Finance Automation &amp; AI">
-  <meta property="og:description" content="Finance operations experience applied to payment controls, process automation and AI. Explore three case studies.">
-  <meta property="og:url" content="https://esteban2507.github.io/portfolio/">
-  <meta property="og:image" content="https://esteban2507.github.io/portfolio/img/perfil.jpg">
-  <meta property="og:image:alt" content="Portrait of Esteban Gabrielloni">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Esteban Gabrielloni | Finance Automation &amp; AI">
-  <meta name="twitter:description" content="Case studies in payment controls, invoice reconciliation and finance automation.">
-  <meta name="twitter:image" content="https://esteban2507.github.io/portfolio/img/perfil.jpg">
-  <meta name="twitter:image:alt" content="Portrait of Esteban Gabrielloni">
-  <link rel="icon" href="img/favicon.png" type="image/png">
-  <link rel="stylesheet" href="Estilo.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Esteban Gabrielloni",
-    "jobTitle": "ITP Associate Ssr – Controls & Approvals",
-    "url": "https://esteban2507.github.io/portfolio/",
-    "image": "https://esteban2507.github.io/portfolio/img/perfil.jpg",
-    "sameAs": ["https://www.linkedin.com/in/egabrielloni", "https://github.com/Esteban2507"],
-    "knowsAbout": ["Finance operations", "Payment controls", "Invoice reconciliation", "Process automation", "Power BI", "Power Automate", "Copilot Studio"]
-  }
-  </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0D4EQQWC4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-D0D4EQQWC4');
-  </script>
-  <script defer src="portfolio.js"></script>
-  <script defer src="guestbook.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spendly - Control Dinámico de Gastos Personales</title>
+  <meta name="description" content="Spendly: control de gastos mensuales, presupuesto interactivo, gráficos de evolución y PWA offline">
+  <meta name="theme-color" content="#00e5bc">
+
+  <!-- PWA & Favicons -->
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Spendly">
+
+  <!-- Estilos Dinámicos y Coloridos -->
+  <link rel="stylesheet" href="./css/styles.css">
 </head>
-<body id="top">
-  <a class="skip-link" href="#principal">Skip to main content</a>
-  <header class="site-header">
-    <div class="shell masthead">
-      <a class="brand" href="#top" aria-label="Esteban Gabrielloni, home">
-        <span class="brand-mark" aria-hidden="true">EG</span>
-        <span>Esteban G.</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        Menu <span class="nav-chevron" aria-hidden="true"></span>
+<body>
+  <!-- Contenedor de Notificaciones Toast Flotantes -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <main>
+    <!-- Encabezado con Identidad y Selector de Mes -->
+    <header>
+      <div class="brand-area">
+        <img src="./assets/brand/spendly-header-logo.png" alt="Spendly" class="header-logo">
+      </div>
+      <div class="row">
+        <button id="theme-btn" class="btn-icon" title="Cambiar tema (Claro / Oscuro / Sistema)" aria-label="Cambiar tema">🌙</button>
+        <div class="nav">
+          <button id="prev" aria-label="Mes anterior">‹</button>
+          <span id="mlabel">Noviembre 2026</span>
+          <button id="next" aria-label="Mes siguiente">›</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Barra de Pestañas Dinámicas -->
+    <nav class="tabs-nav" aria-label="Pestañas de navegación">
+      <button class="tab-btn active" data-tab="summary">
+        <span>📊</span> Resumen
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <ul>
-          <li><a href="#proyectos">Work</a></li>
-          <li><a href="#sobre-mi">About</a></li>
-          <li><a href="#habilidades">Toolbox</a></li>
-          <li><a href="#contacto">Contact</a></li>
-          <li><a class="nav-social" href="https://www.linkedin.com/in/egabrielloni">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+      <button class="tab-btn" data-tab="movements">
+        <span>💳</span> Movimientos
+      </button>
+      <button class="tab-btn" data-tab="recurring">
+        <span>🔄</span> Recurrentes
+      </button>
+      <button class="tab-btn" data-tab="settings">
+        <span>⚙️</span> Ajustes
+      </button>
+    </nav>
 
-  <main id="principal" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="shell hero-inner">
-        <div class="hero-copy">
-          <p class="hero-kicker">FINANCE <span aria-hidden="true">·</span> AUTOMATION <span aria-hidden="true">·</span> AI</p>
-          <h1 id="hero-title">Finance Automation &amp; AI</h1>
-          <p class="hero-intro">I turn manual finance processes into automated workflows that strengthen controls, surface exceptions and save time.</p>
-          <div class="hero-actions">
-            <a class="button button--primary" href="#proyectos">View Projects <span aria-hidden="true">↓</span></a>
-            <a class="button button--outline" href="#sobre-mi">About Me</a>
+    <!-- ====================================================================
+         PESTAÑA 1: RESUMEN / DASHBOARD
+         ==================================================================== -->
+    <section id="tab-summary" class="tab-content active">
+      <!-- Tarjeta Hero Resumen Dinámica -->
+      <div class="hero-card">
+        <div class="hero-title">Gastado este mes</div>
+        <div class="hero-amount" id="hero-total">0,00 €</div>
+        <div class="hero-delta" id="hero-delta">Sin datos de mes anterior</div>
+
+        <div class="hero-metrics">
+          <div class="hero-metric-box">
+            <span>Presupuesto</span>
+            <b id="hero-metric-budget">—</b>
           </div>
-          <ul class="hero-links" aria-label="Professional profiles">
-            <li><a href="https://www.linkedin.com/in/egabrielloni">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a></li>
-            <li><a href="https://github.com/Esteban2507">GitHub <span class="external-arrow" aria-hidden="true"></span></a></li>
-          </ul>
-        </div>
-        <div class="hero-lines" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </div>
-      </div>
-    </section>
-
-    <section class="impact" aria-labelledby="impact-title">
-      <div class="shell impact-inner">
-        <h2 id="impact-title">Impact</h2>
-        <p class="impact-number"><span aria-hidden="true">~60%</span><span class="visually-hidden">Approximately 60 percent</span></p>
-        <div class="impact-copy">
-          <p class="impact-label">less time spent on payment checks</p>
-          <p>Estimated reduction in the time I spent on payment checks that previously relied on visual comparison.</p>
-        </div>
-        <a class="text-link" href="pages/Proyecto1.html">Read the payment control case <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
-    <section class="section section--tint" aria-labelledby="capabilities-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="capabilities-title">What I Do</h2>
-        </div>
-        <ul class="capabilities">
-          <li class="capability tone-automation">
-            <h3>Financial Process Automation</h3>
-            <p>Automate repetitive steps in financial controls, report preparation and reconciliations.</p>
-          </li>
-          <li class="capability tone-data">
-            <h3>Data &amp; Analytics</h3>
-            <p>Turn operational data into comparisons, exception lists and tools for decisions.</p>
-          </li>
-          <li class="capability tone-controls">
-            <h3>Controls &amp; Process Improvement</h3>
-            <p>Define consistent checks and make it easier for people to review the cases that need attention.</p>
-          </li>
-          <li class="capability tone-ai">
-            <h3>AI for Finance</h3>
-            <p>Use Copilot and conversational agents to guide and coordinate financial workflows.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" id="proyectos" aria-labelledby="featured-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="featured-title">Featured Projects</h2>
-        </div>
-        <article class="feature feature--primary tone-controls">
-          <div class="feature-copy">
-            <span class="tag">Finance Controls</span>
-            <h3>Payment Control Automation</h3>
-            <p>Payment checks relied on visual comparisons across reports. I built a control that applies the same rules across sources and brings differences into one view for review.</p>
-            <p class="feature-result"><strong>~60% less time</strong> on the payment checks I previously performed visually.</p>
-            <ul class="tech-list" aria-label="Technologies">
-              <li>Power BI</li><li>Power Query</li><li>DAX</li>
-            </ul>
-            <a class="text-link" href="pages/Proyecto1.html">Read the payment control case <span aria-hidden="true">→</span></a>
+          <div class="hero-metric-box">
+            <span>Ritmo Diario</span>
+            <b id="hero-metric-daily">0,00 € / día</b>
           </div>
-          <figure class="control-flow">
-            <figcaption>Payment check workflow</figcaption>
-            <div class="flow-sources">
-              <span>Invoice records</span><span>ERP reports</span>
+          <div class="hero-metric-box">
+            <span>Categoría Top</span>
+            <b id="hero-metric-top">—</b>
+          </div>
+        </div>
+
+        <button type="button" class="btn-scan-hero" id="btn-scan-receipt-hero">
+          <span>🧾</span> Subir o Escanear Comprobante (PDF / Foto)
+        </button>
+      </div>
+
+      <!-- Desglose por Categoría con Barras y Emojis -->
+      <div class="card">
+        <h2><span>🏷️</span> Gastos por Categoría</h2>
+        <div id="cats"></div>
+      </div>
+
+      <!-- Evolución Histórica Interactiva -->
+      <div class="card">
+        <div class="row between">
+          <div>
+            <h2 style="margin:0"><span>📈</span> Evolución de Gastos</h2>
+            <div class="sub">Toca cualquier barra para navegar directamente a ese mes.</div>
+          </div>
+          <div class="row">
+            <select id="range" aria-label="Rango de evolución">
+              <option value="3">3 meses</option>
+              <option value="6" selected>6 meses</option>
+              <option value="12">12 meses</option>
+            </select>
+            <button id="csvevo" title="Descargar histórico en CSV">Exportar CSV</button>
+          </div>
+        </div>
+
+        <div id="evo"></div>
+        <div id="evoleg"></div>
+        <div class="stats" id="evostats"></div>
+        <div class="sub" id="evomove" style="margin-top:8px"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PESTAÑA 2: MOVIMIENTOS & FORMULARIO
+         ==================================================================== -->
+    <section id="tab-movements" class="tab-content">
+      <!-- Escáner / Subida de Comprobantes (PDF o Imagen) -->
+      <div class="card receipt-dropzone-card" id="receipt-dropzone">
+        <div class="receipt-dropzone-inner">
+          <div class="receipt-dropzone-left">
+            <div class="receipt-dropzone-icon">🧾</div>
+            <div class="receipt-dropzone-text">
+              <h3>Subir Comprobante o Factura (PDF / Imagen)</h3>
+              <p>Arrastra aquí tu ticket o pulsa para escanear. Spendly leerá los datos para que los confirmes.</p>
             </div>
-            <ol>
-              <li><strong>Compare key fields</strong><span>Payee, document details, currency and amount</span></li>
-              <li><strong>Flag discrepancies</strong><span>Route exceptions to a reviewer</span></li>
-            </ol>
-            <p>Conceptual diagram</p>
-          </figure>
-        </article>
-        <div class="feature-pair">
-          <article class="feature tone-ai">
-            <div class="feature-copy">
-              <span class="tag">Artificial Intelligence</span>
-              <h3>Invoice Reconciliation Agent</h3>
-              <p>I built a conversational agent that coordinates report preparation and reconciliation. The team can review recorded matches and exceptions before deciding on approvals.</p>
-              <ul class="tech-list" aria-label="Technologies">
-                <li>Copilot Studio</li><li>Power Automate</li><li>SharePoint</li>
-              </ul>
-              <a class="text-link" href="pages/agente-conciliacion-facturas-detalle.html">Read the agent case <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-          <article class="feature tone-automation">
-            <div class="feature-copy">
-              <span class="tag">Automation</span>
-              <h3>Accounting Validation with VBA</h3>
-              <p>I automated repetitive report comparisons in Excel so the same validation rules run consistently and reviewers can investigate differences.</p>
-              <ul class="tech-list" aria-label="Technologies">
-                <li>Excel</li><li>VBA</li>
-              </ul>
-              <a class="text-link" href="pages/Proyecto3.html">Read the accounting validation case <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--tint" id="library" aria-labelledby="library-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="library-title">Project Library</h2>
-          <p>Dashboards, data projects and interactive demos.</p>
-        </div>
-        <div class="library-grid">
-          <article class="library-card tone-data">
-            <span class="tag">Data &amp; Analytics</span>
-            <h3>Operations KPIs</h3>
-            <p>A single view of operational indicators to help teams track performance.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Power BI</li><li>DAX</li></ul>
-            <a class="text-link" href="pages/Proyecto2.html">View the KPI project <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="library-card tone-controls">
-            <span class="tag">Finance Controls</span>
-            <h3>Invoice Control Dashboard</h3>
-            <p>Checks invoice data across two sources and makes differences easier to find.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Power BI</li><li>DAX</li><li>Data modeling</li></ul>
-            <a class="text-link" href="pages/Proyecto5.html">View the invoice control project <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="library-card tone-ai">
-            <span class="tag">Artificial Intelligence</span>
-            <h3>AI Invoice Auditor</h3>
-            <p>A demo that extracts fields from sample invoice text and checks formats, totals and duplicates.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Generative AI</li><li>React</li></ul>
-            <a class="text-link" href="pages/auditor-facturas-detalle.html">View the invoice auditor demo <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="library-card tone-ai">
-            <span class="tag">Artificial Intelligence</span>
-            <h3>Data Explorer with AI</h3>
-            <p>Ask questions in Spanish about a CSV or Excel file and get visual summaries.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Generative AI</li><li>React</li><li>Chart.js</li></ul>
-            <a class="text-link" href="pages/explorador-datos-detalle.html">View the data explorer demo <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="library-card tone-improvement">
-            <span class="tag">Process Improvement</span>
-            <h3>Executive Report Generator</h3>
-            <p>A demo that turns sample input into a draft executive summary for review.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Generative AI</li><li>React</li></ul>
-            <a class="text-link" href="pages/generador-reportes-detalle.html">View the report generator demo <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="library-card tone-data">
-            <span class="tag">Data &amp; Analytics</span>
-            <h3>Sales Analysis</h3>
-            <p>Explores sales across regions and product lines with Python visualizations.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Python</li><li>pandas</li><li>Matplotlib</li></ul>
-            <a class="text-link" href="pages/Proyecto4.html">View the sales analysis project <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="library-card tone-automation">
-            <span class="tag">Automation</span>
-            <h3>Translation API</h3>
-            <p>A Flask web interface that translates text between languages.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Python</li><li>Flask</li><li>googletrans</li></ul>
-            <a class="text-link" href="pages/Proyecto6.html">View the translation API project <span aria-hidden="true">→</span></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--navy" aria-labelledby="method-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="method-title">How I Build Solutions</h2>
-          <p>I start with the work people do, where errors can enter and which decisions require judgment.</p>
-        </div>
-        <ol class="method-steps">
-          <li><h3>Understand</h3><p>Map the process, pain points and risks.</p></li>
-          <li><h3>Simplify</h3><p>Reduce steps and define the business rules.</p></li>
-          <li><h3>Automate</h3><p>Build the workflow with data, automation and AI where useful.</p></li>
-          <li><h3>Control</h3><p>Flag exceptions and keep people in charge of decisions.</p></li>
-          <li><h3>Measure</h3><p>Track time saved, errors prevented and changes in the process.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section" id="habilidades" aria-labelledby="toolbox-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="toolbox-title">Toolbox</h2>
-        </div>
-        <div class="toolbox">
-          <article class="toolbox-group tone-data">
-            <h3>Data &amp; Visualization</h3>
-            <ul><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Excel</li></ul>
-          </article>
-          <article class="toolbox-group tone-automation">
-            <h3>Automation</h3>
-            <ul><li>Python</li><li>Power Automate</li><li>Office Scripts</li></ul>
-          </article>
-          <article class="toolbox-group tone-ai">
-            <h3>Artificial Intelligence</h3>
-            <ul><li>Microsoft Copilot</li><li>Copilot Studio</li><li>Generative AI</li></ul>
-          </article>
-          <article class="toolbox-group tone-controls">
-            <h3>Business</h3>
-            <ul><li>Finance Operations</li><li>Payment Controls</li><li>Reconciliations</li><li>Process Improvement</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--tint" id="sobre-mi" aria-labelledby="about-title">
-      <div class="shell about-layout">
-        <div class="about-copy">
-          <div class="section-heading">
-            <p class="eyebrow">About Me</p>
-            <h2 id="about-title">Finance professional turned automation builder.</h2>
           </div>
-          <p>I’m Esteban Gabrielloni. Working in finance operations and payment controls showed me how much critical work depended on repetitive, manual checks. I began building tools to apply those checks consistently and help reviewers find the differences that matter.</p>
-          <p>Today I work as an <strong>ITP Associate Ssr – Controls &amp; Approvals</strong>, combining finance operations with analytics, process automation and AI. My training includes IA Forward.</p>
-          <a class="text-link" href="https://esteban2507.github.io/CV-Esteban/en_version.html">View my CV <span class="external-arrow" aria-hidden="true"></span></a>
+          <button type="button" class="pri" id="btn-scan-receipt">
+            <span>📷</span> Subir Ticket
+          </button>
+          <input type="file" id="receipt-file-input" accept="image/*,application/pdf" style="display:none">
         </div>
-        <img class="about-portrait" src="img/esteban-portrait.webp" width="480" height="480" alt="Portrait of Esteban Gabrielloni" loading="lazy" decoding="async">
       </div>
-    </section>
 
-    <section class="section" id="experiencia" aria-labelledby="journey-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="journey-title">Professional Journey</h2>
-          <p>My goal is to grow into a Process Specialist role.</p>
+      <!-- Formulario para Registrar Nuevo Gasto -->
+      <div class="card">
+        <div class="form-card-header">
+          <h2 style="margin:0"><span>✨</span> Registrar Nuevo Gasto</h2>
+          <span class="sub">Elige categoría y monto</span>
         </div>
-        <ol class="journey">
-          <li>Finance Operations</li>
-          <li>Controls &amp; Approvals</li>
-          <li>Data Analytics</li>
-          <li>Process Automation</li>
-          <li>AI for Finance</li>
-        </ol>
+
+        <!-- Aviso de edición (solo visible al editar un gasto) -->
+        <div id="edit-banner" class="edit-banner" hidden>
+          <span id="edit-banner-text"></span>
+          <button type="button" id="cancel-edit">Cancelar</button>
+        </div>
+
+        <!-- Chips Visuales de Categorías con Emojis -->
+        <div id="cat-chips" class="category-chips-grid"></div>
+
+        <div class="form-inputs">
+          <input id="desc" class="w" placeholder="Comercio o concepto (ej. Supermercado)" maxlength="80" aria-label="Descripción">
+          <input id="amt" inputmode="decimal" placeholder="Importe (ej. 24.50)" aria-label="Importe">
+          <select id="cat" aria-label="Categoría seleccionada"></select>
+          <input id="date" type="date" aria-label="Fecha del gasto">
+          <button class="pri" id="add">＋ Añadir Gasto</button>
+        </div>
+
+        <label class="sub" style="display:inline-flex;gap:8px;align-items:center;margin-top:12px;cursor:pointer">
+          <input type="checkbox" id="rec" style="padding:0"> Repetir automáticamente cada mes (alquiler, Netflix, etc.)
+        </label>
+        <div class="err" id="err"></div>
       </div>
-    </section>
 
-    <section class="contact section--navy" id="contacto" aria-labelledby="contact-title">
-      <div class="shell contact-inner">
-        <div class="contact-heading">
-          <h2 id="contact-title">Contact</h2>
-          <address class="contact-links">
-            <a href="mailto:egabrielloni@yahoo.com.ar">Email</a>
-            <a href="https://www.linkedin.com/in/egabrielloni">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
-            <a href="https://github.com/Esteban2507">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
-            <a href="https://esteban2507.github.io/CV-Esteban/en_version.html">View CV <span class="external-arrow" aria-hidden="true"></span></a>
-          </address>
-        </div>
-        <details class="guestbook" id="firmas">
-          <summary>Guestbook</summary>
-          <div class="guestbook-content">
-            <p>Messages are saved in this browser. Other visitors can’t see them, and they aren’t sent to Esteban.</p>
-            <noscript><p>Enable JavaScript to use the guestbook.</p></noscript>
-            <form id="guestbook-form">
-              <label for="gb-name">Name or alias</label>
-              <input id="gb-name" type="text" maxlength="100" required>
-              <label for="gb-message">Message</label>
-              <textarea id="gb-message" rows="3" maxlength="800" required></textarea>
-              <label for="gb-sentiment">How was your visit?</label>
-              <select id="gb-sentiment">
-                <option value="🚀 Excelente">Excellent</option>
-                <option value="✨ Muy Bueno" selected>Very good</option>
-                <option value="👍 Bueno">Good</option>
-                <option value="🤔 Interesante">Interesting</option>
-              </select>
-              <button class="button button--primary" type="submit" disabled>Save message</button>
-              <p id="guestbook-status" role="status"></p>
-            </form>
-            <div class="signatures-list" id="signatures-list"></div>
+      <!-- Listado y Búsqueda de Movimientos -->
+      <div class="card">
+        <div class="row between" style="margin-bottom:12px">
+          <h2 style="margin:0"><span>📋</span> Movimientos del Mes</h2>
+          <div class="row">
+            <input id="search" type="search" placeholder="🔍 Buscar..." style="width:130px" aria-label="Buscar movimientos">
+            <select id="filter" aria-label="Filtrar por categoría"></select>
+            <button id="csv" title="Exportar movimientos del mes actual">Exportar CSV</button>
           </div>
-        </details>
+        </div>
+
+        <div id="list" class="movements-container"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PESTAÑA 3: GASTOS RECURRENTES Y SUSCRIPCIONES
+         ==================================================================== -->
+    <section id="tab-recurring" class="tab-content">
+      <div class="card">
+        <h2><span>🔄</span> Gastos Periódicos y Suscripciones</h2>
+        <div class="sub" style="margin-bottom:14px">
+          Spendly analiza tus patrones y te sugiere cargos fijos para que no tengas que anotarlos cada mes.
+        </div>
+        <div id="sug"></div>
+        <div id="rlist"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PESTAÑA 4: AJUSTES, PRESUPUESTO Y RESPALDO
+         ==================================================================== -->
+    <section id="tab-settings" class="tab-content">
+      <!-- Configuración de Presupuesto y Moneda -->
+      <div class="card">
+        <h2><span>🎯</span> Presupuesto y Moneda</h2>
+        <div class="row" style="margin-top:10px">
+          <div>
+            <label class="lbl" for="budget" style="display:block;margin-bottom:4px">Presupuesto Mensual</label>
+            <input id="budget" type="number" min="0" step="10" placeholder="Sin definir" style="width:140px">
+          </div>
+          <div>
+            <label class="lbl" for="cur" style="display:block;margin-bottom:4px">Divisa</label>
+            <select id="cur">
+              <option>EUR</option>
+              <option>USD</option>
+              <option>MXN</option>
+              <option>ARS</option>
+              <option>COP</option>
+              <option>CLP</option>
+              <option>GBP</option>
+              <option>UYU</option>
+              <option>PEN</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="bar"><i id="bfill"></i></div>
+        <div class="sub" id="bsub">Define un presupuesto para medir tu progreso mensual</div>
+      </div>
+
+      <!-- Respaldo de Datos Seguro -->
+      <div class="card">
+        <h2><span>🔒</span> Respaldo de tus Datos</h2>
+        <div class="sub" style="margin-bottom:14px">
+          Tus gastos se guardan en este navegador. Descarga un respaldo para conservar una copia o transferirlos a otro dispositivo.
+        </div>
+        <div class="row">
+          <button id="bk" class="pri">💾 Descargar Respaldo (.json)</button>
+          <button id="rs">📥 Restaurar Respaldo</button>
+          <input id="rsfile" type="file" accept="application/json,.json" hidden>
+        </div>
+      </div>
+
+      <!-- Gestión de Categorías Personalizadas -->
+      <div class="card" id="categories-manager-card">
+        <div class="row between" style="align-items:flex-start;margin-bottom:12px">
+          <div>
+            <h2><span>🏷️</span> Categorías Personalizadas</h2>
+            <div class="sub">Personaliza tus categorías de gastos, añade nuevos emojis o colores, o crea las tuyas propias.</div>
+          </div>
+          <button id="btn-reset-categories" class="btn-secondary" style="font-size:12px;padding:6px 10px" title="Restaura las 8 categorías originales de Spendly">
+            Restaurar por defecto
+          </button>
+        </div>
+
+        <!-- Lista de categorías existentes -->
+        <div id="settings-categories-list" class="settings-categories-list"></div>
+
+        <!-- Formulario editor de categorías -->
+        <div id="category-editor-box" class="category-editor-box">
+          <h3 id="cat-editor-title" style="margin:0 0 12px 0;font-size:15px;display:flex;align-items:center;gap:6px">
+            <span>✨</span> <span id="cat-editor-heading-text">Nueva categoría</span>
+          </h3>
+
+          <div class="cat-editor-fields">
+            <div class="cat-field-row">
+              <div style="flex:1">
+                <label class="lbl" for="cat-edit-name" style="display:block;margin-bottom:4px">Nombre</label>
+                <input id="cat-edit-name" placeholder="Ej. Mascotas, Gimnasio..." maxlength="30" style="width:100%">
+              </div>
+              <div style="width:110px">
+                <label class="lbl" for="cat-edit-icon" style="display:block;margin-bottom:4px">Icono / Emoji</label>
+                <input id="cat-edit-icon" placeholder="🏷️" maxlength="4" style="width:100%;text-align:center;font-size:18px">
+              </div>
+            </div>
+
+            <!-- Selector rápido de emojis -->
+            <div>
+              <label class="lbl" style="display:block;margin-bottom:4px">Emojis populares</label>
+              <div id="emoji-picker-quick" class="emoji-picker-quick"></div>
+            </div>
+
+            <!-- Selector y paleta de color -->
+            <div>
+              <label class="lbl" style="display:block;margin-bottom:4px">Color representativo</label>
+              <div class="row" style="align-items:center;gap:10px">
+                <input id="cat-edit-color" type="color" value="#00E5BC" style="width:48px;height:38px;padding:2px;cursor:pointer">
+                <div id="color-palette-quick" class="color-palette-quick"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="cat-editor-error" class="err" style="margin-top:10px;display:none"></div>
+
+          <div class="row" style="margin-top:14px;gap:8px">
+            <button id="btn-save-category" class="pri">Guardar Categoría</button>
+            <button id="btn-cancel-cat-edit" class="btn-secondary" style="display:none">Cancelar</button>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="shell">
-      <p class="site-credit" lang="es">© 2026 Portafolio <span aria-hidden="true">·</span> Desarrollado por <strong>Esteban Gabrielloni</strong></p>
-    </div>
+    <p>© 2026 Spendly <span aria-hidden="true">·</span> Desarrollado por <strong>Esteban Gabrielloni</strong></p>
   </footer>
+
+  <!-- Modal de Revisión y Corrección de Comprobante -->
+  <div id="receipt-modal" class="modal-overlay" hidden>
+    <div class="modal-container">
+      <div class="modal-header">
+        <div class="modal-title">
+          <span class="modal-title-icon">🧾</span>
+          <h3>Revisar Comprobante Leído</h3>
+        </div>
+        <button type="button" class="btn-close-modal" id="btn-close-receipt-modal" aria-label="Cerrar modal">✕</button>
+      </div>
+
+      <!-- Estado durante la extracción -->
+      <div id="receipt-loading" class="receipt-loading-box" hidden>
+        <div class="spinner"></div>
+        <div id="receipt-loading-text" class="receipt-loading-text">Leyendo comprobante...</div>
+        <div class="sub">Extrayendo texto, montos y comercio</div>
+      </div>
+
+      <!-- Formulario de Revisión y Corrección -->
+      <div id="receipt-review-form" class="receipt-review-content">
+        <div class="receipt-preview-banner">
+          <div id="receipt-preview-thumb" class="receipt-thumb">📄</div>
+          <div class="receipt-file-meta">
+            <b id="receipt-file-name">comprobante.pdf</b>
+            <span class="sub">✨ Datos detectados. Puedes corregir cualquier dato antes de guardar:</span>
+          </div>
+        </div>
+
+        <div class="receipt-fields-grid">
+          <div class="field-group">
+            <label class="lbl" for="receipt-desc">Comercio o Descripción</label>
+            <input id="receipt-desc" type="text" placeholder="Ej. Supermercado Coto" maxlength="80">
+          </div>
+          <div class="field-group">
+            <label class="lbl" for="receipt-amt">Importe Total</label>
+            <input id="receipt-amt" type="text" inputmode="decimal" placeholder="0.00">
+          </div>
+          <div class="field-group">
+            <label class="lbl" for="receipt-date">Fecha</label>
+            <input id="receipt-date" type="date">
+          </div>
+          <div class="field-group">
+            <label class="lbl" for="receipt-cat">Categoría</label>
+            <select id="receipt-cat"></select>
+          </div>
+        </div>
+
+        <label class="sub" style="display:inline-flex;gap:8px;align-items:center;margin-top:12px;cursor:pointer">
+          <input type="checkbox" id="receipt-rec" style="padding:0"> Repetir este gasto cada mes
+        </label>
+
+        <!-- Acordeón con texto original extraído -->
+        <details class="receipt-raw-details">
+          <summary>Ver texto detectado del comprobante</summary>
+          <pre id="receipt-raw-text"></pre>
+        </details>
+
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" id="btn-cancel-receipt">Descartar</button>
+          <button type="button" class="pri" id="btn-confirm-receipt">✅ Añadir Gasto</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Eliminación y Reasignación Segura de Categoría -->
+  <div id="cat-delete-modal" class="modal-overlay" hidden>
+    <div class="modal-container" style="max-width:440px">
+      <div class="modal-header">
+        <div class="modal-title">
+          <span class="modal-title-icon">🗑️</span>
+          <h3 id="cat-delete-title" style="margin:0;font-size:18px">Eliminar Categoría</h3>
+        </div>
+        <button type="button" class="btn-close-modal" id="btn-close-cat-modal" aria-label="Cerrar modal">✕</button>
+      </div>
+      <div style="padding:16px 0">
+        <p id="cat-delete-msg" style="margin:0 0 14px 0;line-height:1.45;font-size:14px;color:var(--tx)"></p>
+        <div id="cat-reassign-group">
+          <label class="lbl" for="reassign-cat-select" style="display:block;margin-bottom:6px">Reasignar movimientos y reglas a:</label>
+          <select id="reassign-cat-select" style="width:100%"></select>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="btn-cancel-cat-delete" class="btn-secondary">Cancelar</button>
+        <button type="button" id="btn-confirm-cat-delete" class="pri danger">Eliminar y Reasignar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Librería PDF.js para lectura de comprobantes PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+  <!-- Módulo Principal ES6 -->
+  <script type="module" src="./js/app.js"></script>
 </body>
 </html>
