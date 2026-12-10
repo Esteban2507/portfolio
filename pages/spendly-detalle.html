@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spendly | Esteban Gabrielloni</title>
+  <meta name="description" content="App web instalable de finanzas personales que controla presupuestos, escanea tickets con OCR y detecta gastos recurrentes.">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://esteban2507.github.io/portfolio/pages/spendly-detalle.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Spendly | Esteban Gabrielloni">
+  <meta property="og:description" content="App web instalable de finanzas personales que controla presupuestos, escanea tickets con OCR y detecta gastos recurrentes.">
+  <meta property="og:url" content="https://esteban2507.github.io/portfolio/pages/spendly-detalle.html">
+  <link rel="icon" href="../img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../Estilo.css">
+  <link rel="stylesheet" href="project-pages.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0D4EQQWC4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-D0D4EQQWC4');
+  </script>
+</head>
+<body class="project-page project-page--apps">
+  <a class="skip-link" href="#principal">Ir al contenido</a>
+
+  <header class="project-page__header">
+    <div class="shell project-page__navigation">
+      <a class="project-page__brand" href="../index.html">Esteban G.</a>
+      <nav aria-label="Navegación del proyecto">
+        <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal" tabindex="-1">
+    <div class="project-page__hero">
+      <div class="shell">
+        <div class="project-page__context">
+          <span class="project-page__category">Apps y Demos</span>
+          <span>PWA instalable</span>
+        </div>
+        <h1>Spendly</h1>
+        <p>Una aplicación instalable de finanzas personales que registra presupuestos, escanea tickets con OCR y detecta gastos recurrentes sin depender de servidores.</p>
+      </div>
+    </div>
+
+    <div class="shell project-page__body">
+      <article class="project-page__story" aria-label="Resumen del proyecto">
+        <section>
+          <h2>El problema</h2>
+          <p>
+            Llevar presupuestos personales suele implicar planillas incómodas o aplicaciones que suben datos
+            financieros privados a servidores externos. Spendly propone una alternativa liviana y local en el
+            propio dispositivo.
+          </p>
+        </section>
+        <section>
+          <h2>Lo que construí</h2>
+          <p>
+            Progressive Web App hecha con HTML, CSS y JavaScript modular sin paso de compilación. Permite definir
+            presupuestos mensuales, cargar gastos por categoría, leer tickets PDF o imagen con OCR, detectar
+            gastos recurrentes y exportar a CSV o JSON, guardando todo en IndexedDB con respaldo en localStorage.
+          </p>
+        </section>
+        <section>
+          <h2>Tecnologías</h2>
+          <ul class="project-page__tools">
+            <li>JavaScript (ES modules)</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>IndexedDB</li>
+            <li>Service Worker</li>
+            <li>PDF.js</li>
+            <li>Tesseract.js</li>
+            <li>Node test runner</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Resultado y calidad</h2>
+          <p>
+            Aplicación instalable en teléfono o computadora que funciona sin backend. Doce pruebas unitarias cubren
+            el análisis de tickets, la sanitización de estado y la detección de gastos recurrentes, además de proteger
+            las exportaciones CSV contra inyección de fórmulas.
+          </p>
+        </section>
+      </article>
+
+      <figure class="project-page__figure">
+        <figcaption>Flujo de carga de tickets</figcaption>
+        <ol class="project-page__flow">
+          <li>
+            <div>
+              <strong>Escanear el comprobante</strong>
+              <span>Subir un PDF o imagen y leer su texto mediante OCR en el navegador.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Extraer los campos</strong>
+              <span>Heurísticas identifican la fecha, el importe y el comercio.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Revisar y guardar</strong>
+              <span>Validar los datos en pantalla y almacenarlos localmente en el dispositivo.</span>
+            </div>
+          </li>
+        </ol>
+      </figure>
+    </div>
+
+    <div class="shell project-page__continuation">
+      <section class="project-page__demo" aria-labelledby="links-heading">
+        <h2 id="links-heading">Explorar el código</h2>
+        <a class="button button--primary" href="https://github.com/Esteban2507/spendly" target="_blank" rel="noopener noreferrer">
+          Ver Spendly en GitHub <span class="external-arrow" aria-hidden="true"></span>
+        </a>
+      </section>
+      <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+    </div>
+  </main>
+
+  <footer class="project-page__footer">
+    <div class="shell project-page__footer-inner">
+      <nav aria-label="Enlaces de contacto">
+        <a href="mailto:egabrielloni@yahoo.com.ar">Email</a>
+        <a href="https://www.linkedin.com/in/egabrielloni" target="_blank" rel="noopener noreferrer">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
+        <a href="https://github.com/Esteban2507" target="_blank" rel="noopener noreferrer">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
+      </nav>
+      <p class="site-credit project-page__credit">
+        © 2026 Spendly <span aria-hidden="true">·</span>
+        Desarrollado por <strong>Esteban Gabrielloni</strong>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

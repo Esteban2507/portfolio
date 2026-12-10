@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tablero de control de facturas | Esteban Gabrielloni</title>
+  <meta name="description" content="Tablero en Power BI que valida si las facturas de proveedores coinciden correctamente entre dos fuentes.">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://esteban2507.github.io/portfolio/pages/Proyecto5.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tablero de control de facturas | Esteban Gabrielloni">
+  <meta property="og:description" content="Tablero en Power BI que valida si las facturas de proveedores coinciden correctamente entre dos fuentes.">
+  <meta property="og:url" content="https://esteban2507.github.io/portfolio/pages/Proyecto5.html">
+  <link rel="icon" href="../img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../Estilo.css">
+  <link rel="stylesheet" href="project-pages.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0D4EQQWC4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-D0D4EQQWC4');
+  </script>
+</head>
+<body class="project-page project-page--data">
+  <a class="skip-link" href="#principal">Ir al contenido</a>
+
+  <header class="project-page__header">
+    <div class="shell project-page__navigation">
+      <a class="project-page__brand" href="../index.html">Esteban G.</a>
+      <nav aria-label="Navegación del proyecto">
+        <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal" tabindex="-1">
+    <div class="project-page__hero">
+      <div class="shell">
+        <div class="project-page__context">
+          <span class="project-page__category">Data y Power BI</span>
+          <span>Caso real anonimizado</span>
+        </div>
+        <h1>Tablero de control de facturas</h1>
+        <p>Un tablero en Power BI que verifica si las facturas de proveedores están registradas de forma consistente entre dos fuentes.</p>
+      </div>
+    </div>
+
+    <div class="shell project-page__body">
+      <article class="project-page__story" aria-label="Resumen del proyecto">
+        <section>
+          <h2>El problema</h2>
+          <p>
+            Las facturas cargadas en dos sistemas debían revisarse antes del pago para detectar registros
+            faltantes o diferencias de datos.
+          </p>
+        </section>
+        <section>
+          <h2>Lo que construí</h2>
+          <p>
+            Modelé ambas fuentes en Power BI y escribí medidas DAX que comparan proveedor, número de
+            comprobante, moneda e importe, señalando con indicadores visuales qué registros necesitan revisión.
+          </p>
+        </section>
+        <section>
+          <h2>Tecnologías</h2>
+          <ul class="project-page__tools">
+            <li>Power BI</li>
+            <li>DAX</li>
+            <li>Modelado de datos</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Resultado</h2>
+          <p>
+            El tablero separa de inmediato las coincidencias de las discrepancias y brinda acceso directo al
+            registro de origen cuando la factura está correctamente cargada.
+          </p>
+        </section>
+      </article>
+
+      <figure class="project-page__figure">
+        <figcaption>Flujo de validación de facturas</figcaption>
+        <ol class="project-page__flow">
+          <li>
+            <div>
+              <strong>Cruzar dos fuentes</strong>
+              <span>Vincular los registros equivalentes de cada factura entre sistemas.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Validar campos críticos</strong>
+              <span>Comparar proveedor, comprobante, moneda e importe.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Mostrar estado de revisión</strong>
+              <span>Destacar desvíos y ofrecer enlace directo al registro correcto.</span>
+            </div>
+          </li>
+        </ol>
+      </figure>
+    </div>
+
+    <div class="shell project-page__continuation">
+      <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+    </div>
+  </main>
+
+  <footer class="project-page__footer">
+    <div class="shell project-page__footer-inner">
+      <nav aria-label="Enlaces de contacto">
+        <a href="mailto:egabrielloni@yahoo.com.ar">Email</a>
+        <a href="https://www.linkedin.com/in/egabrielloni" target="_blank" rel="noopener noreferrer">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
+        <a href="https://github.com/Esteban2507" target="_blank" rel="noopener noreferrer">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
+      </nav>
+      <p class="site-credit project-page__credit">
+        © 2026 Tablero de control de facturas <span aria-hidden="true">·</span>
+        Desarrollado por <strong>Esteban Gabrielloni</strong>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Control de pagos automatizado | Esteban Gabrielloni</title>
+  <meta name="description" content="Control en Power BI que cruza registros de pago con reportes de respaldo y agrupa discrepancias para revisión.">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://esteban2507.github.io/portfolio/pages/Proyecto1.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Control de pagos automatizado | Esteban Gabrielloni">
+  <meta property="og:description" content="Control en Power BI que cruza registros de pago con reportes de respaldo y agrupa discrepancias para revisión.">
+  <meta property="og:url" content="https://esteban2507.github.io/portfolio/pages/Proyecto1.html">
+  <link rel="icon" href="../img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../Estilo.css">
+  <link rel="stylesheet" href="project-pages.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0D4EQQWC4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-D0D4EQQWC4');
+  </script>
+</head>
+<body class="project-page project-page--automation">
+  <a class="skip-link" href="#principal">Ir al contenido</a>
+
+  <header class="project-page__header">
+    <div class="shell project-page__navigation">
+      <a class="project-page__brand" href="../index.html">Esteban G.</a>
+      <nav aria-label="Navegación del proyecto">
+        <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal" tabindex="-1">
+    <div class="project-page__hero">
+      <div class="shell">
+        <div class="project-page__context">
+          <span class="project-page__category">Automatización y BI</span>
+          <span>Caso real anonimizado</span>
+        </div>
+        <h1>Control de pagos automatizado</h1>
+        <p>Un control en Power BI que compara registros de pago con reportes de respaldo y deja las diferencias listas para revisar.</p>
+      </div>
+    </div>
+
+    <div class="shell project-page__body">
+      <article class="project-page__story" aria-label="Resumen del proyecto">
+        <section>
+          <h2>El problema</h2>
+          <p>
+            Antes de aprobar pagos, verificaba que el beneficiario, la fecha de emisión, el número de comprobante,
+            la moneda y el importe coincidieran con la información de respaldo. Comparar visualmente entre fuentes
+            llevaba tiempo y dificultaba sostener el mismo criterio en cada revisión.
+          </p>
+        </section>
+        <section>
+          <h2>Lo que construí</h2>
+          <p>
+            Diseñé un tablero en Power BI con Power Query y DAX que normaliza los archivos de origen, cruza cada
+            registro bajo las mismas reglas y señala diferencias o posibles duplicados en una sola vista.
+          </p>
+        </section>
+        <section>
+          <h2>Tecnologías</h2>
+          <ul class="project-page__tools">
+            <li>Power BI</li>
+            <li>Power Query</li>
+            <li>DAX</li>
+            <li>Excel</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Resultado en el proceso</h2>
+          <p>
+            El tablero reúne los desvíos en una pantalla única de control y redujo en ~60% el tiempo dedicado a
+            las verificaciones de pago que antes hacía por comparación visual. El revisor sigue validando la
+            evidencia documental y conserva la decisión final de aprobación.
+          </p>
+        </section>
+      </article>
+
+      <figure class="project-page__figure">
+        <figcaption>Flujo del control de pagos</figcaption>
+        <ol class="project-page__flow">
+          <li>
+            <div>
+              <strong>Preparar registros</strong>
+              <span>Estandarizar los pagos y los reportes de respaldo en una estructura común.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Aplicar reglas de cruce</strong>
+              <span>Comparar beneficiario, fecha, comprobante, moneda e importe.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Revisar excepciones</strong>
+              <span>Analizar las diferencias o posibles duplicados antes de aprobar.</span>
+            </div>
+          </li>
+        </ol>
+      </figure>
+    </div>
+
+    <div class="shell project-page__continuation">
+      <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+    </div>
+  </main>
+
+  <footer class="project-page__footer">
+    <div class="shell project-page__footer-inner">
+      <nav aria-label="Enlaces de contacto">
+        <a href="mailto:egabrielloni@yahoo.com.ar">Email</a>
+        <a href="https://www.linkedin.com/in/egabrielloni" target="_blank" rel="noopener noreferrer">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
+        <a href="https://github.com/Esteban2507" target="_blank" rel="noopener noreferrer">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
+      </nav>
+      <p class="site-credit project-page__credit">
+        © 2026 Control de pagos automatizado <span aria-hidden="true">·</span>
+        Desarrollado por <strong>Esteban Gabrielloni</strong>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

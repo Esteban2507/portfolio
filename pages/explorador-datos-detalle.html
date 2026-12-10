@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explorador de datos con IA | Esteban Gabrielloni</title>
+  <meta name="description" content="Demo interactiva en español para hacer preguntas sobre archivos CSV o Excel y visualizar respuestas en gráficos.">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://esteban2507.github.io/portfolio/pages/explorador-datos-detalle.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Explorador de datos con IA | Esteban Gabrielloni">
+  <meta property="og:description" content="Demo interactiva en español para hacer preguntas sobre archivos CSV o Excel y visualizar respuestas en gráficos.">
+  <meta property="og:url" content="https://esteban2507.github.io/portfolio/pages/explorador-datos-detalle.html">
+  <link rel="icon" href="../img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../Estilo.css">
+  <link rel="stylesheet" href="project-pages.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0D4EQQWC4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-D0D4EQQWC4');
+  </script>
+</head>
+<body class="project-page project-page--ai">
+  <a class="skip-link" href="#principal">Ir al contenido</a>
+
+  <header class="project-page__header">
+    <div class="shell project-page__navigation">
+      <a class="project-page__brand" href="../index.html">Esteban G.</a>
+      <nav aria-label="Navegación del proyecto">
+        <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal" tabindex="-1">
+    <div class="project-page__hero">
+      <div class="shell">
+        <div class="project-page__context">
+          <span class="project-page__category">IA y Demos</span>
+          <span>Prototipo interactivo</span>
+        </div>
+        <h1>Explorador de datos con IA</h1>
+        <p>Una demo en español para hacer preguntas sobre tablas CSV o Excel y obtener respuestas acompañadas de gráficos.</p>
+      </div>
+    </div>
+
+    <div class="shell project-page__body">
+      <article class="project-page__story" aria-label="Resumen del proyecto">
+        <section>
+          <h2>El problema</h2>
+          <p>
+            Explorar una planilla para responder una pregunta inicial suele requerir armar fórmulas, tablas
+            dinámicas o scripts antes de ver la tendencia.
+          </p>
+        </section>
+        <section>
+          <h2>Lo que construí</h2>
+          <p>
+            La app carga archivos CSV o Excel en el navegador con Papa Parse y SheetJS, permite preguntar en
+            español y renderiza la explicación junto a un gráfico de barras, líneas o torta con Chart.js cuando corresponde.
+          </p>
+        </section>
+        <section>
+          <h2>Tecnologías</h2>
+          <ul class="project-page__tools">
+            <li>React</li>
+            <li>JavaScript</li>
+            <li>Chart.js</li>
+            <li>Papa Parse</li>
+            <li>SheetJS</li>
+            <li>APIs de IA Generativa</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Resultado</h2>
+          <p>
+            El prototipo muestra cómo hacer una primera exploración ágil de datos tabulares combinando respuestas
+            conversacionales y visualización inmediata.
+          </p>
+        </section>
+      </article>
+
+      <figure class="project-page__figure">
+        <figcaption>Flujo de exploración</figcaption>
+        <ol class="project-page__flow">
+          <li>
+            <div>
+              <strong>Cargar datos de ejemplo</strong>
+              <span>Abrir un archivo CSV o Excel con información sintética o pública.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Hacer una pregunta</strong>
+              <span>Consultar en español en lenguaje natural sobre la tabla cargada.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Leer o graficar</strong>
+              <span>Revisar la respuesta escrita y el gráfico generado automáticamente.</span>
+            </div>
+          </li>
+        </ol>
+      </figure>
+    </div>
+
+    <div class="shell project-page__continuation">
+      <section class="project-page__demo" aria-labelledby="demo-heading">
+        <h2 id="demo-heading">Probar la demo</h2>
+        <p id="demo-requirements">
+          La demo está en español y requiere una clave API del proveedor que elijas. La consulta y los datos
+          cargados se envían a ese proveedor; usá archivos sintéticos o públicos.
+        </p>
+        <a class="button button--primary" href="explorador-datos.html" aria-describedby="demo-requirements">
+          Abrir demo interactiva <span aria-hidden="true">→</span>
+        </a>
+      </section>
+      <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+    </div>
+  </main>
+
+  <footer class="project-page__footer">
+    <div class="shell project-page__footer-inner">
+      <nav aria-label="Enlaces de contacto">
+        <a href="mailto:egabrielloni@yahoo.com.ar">Email</a>
+        <a href="https://www.linkedin.com/in/egabrielloni" target="_blank" rel="noopener noreferrer">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
+        <a href="https://github.com/Esteban2507" target="_blank" rel="noopener noreferrer">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
+      </nav>
+      <p class="site-credit project-page__credit">
+        © 2026 Explorador de datos con IA <span aria-hidden="true">·</span>
+        Desarrollado por <strong>Esteban Gabrielloni</strong>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

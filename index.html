@@ -1,24 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Esteban Gabrielloni | Finance Automation &amp; AI</title>
-  <meta name="description" content="Esteban Gabrielloni builds finance workflows that strengthen payment controls, simplify invoice reconciliation and surface exceptions using automation, analytics and AI.">
-  <meta name="theme-color" content="#0B1220">
+  <title>Esteban G. | Automatización, Datos e IA</title>
+  <meta name="description" content="Portafolio de Esteban Gabrielloni: herramientas de automatización financiera, tableros de datos, agentes e IA aplicada.">
+  <meta name="theme-color" content="#f6f7f9">
   <link rel="canonical" href="https://esteban2507.github.io/portfolio/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Esteban Gabrielloni | Finance Automation &amp; AI">
-  <meta property="og:description" content="Finance operations experience applied to payment controls, process automation and AI. Explore three case studies.">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Esteban G. | Automatización, Datos e IA">
+  <meta property="og:description" content="Proyectos reales, tableros en Power BI, automatizaciones en Excel/VBA, agentes y demos interactivas con IA.">
   <meta property="og:url" content="https://esteban2507.github.io/portfolio/">
-  <meta property="og:image" content="https://esteban2507.github.io/portfolio/img/perfil.jpg">
-  <meta property="og:image:alt" content="Portrait of Esteban Gabrielloni">
+  <meta property="og:image" content="https://esteban2507.github.io/portfolio/img/esteban-portrait.webp">
+  <meta property="og:image:alt" content="Retrato de Esteban Gabrielloni">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Esteban Gabrielloni | Finance Automation &amp; AI">
-  <meta name="twitter:description" content="Case studies in payment controls, invoice reconciliation and finance automation.">
-  <meta name="twitter:image" content="https://esteban2507.github.io/portfolio/img/perfil.jpg">
-  <meta name="twitter:image:alt" content="Portrait of Esteban Gabrielloni">
+  <meta name="twitter:title" content="Esteban G. | Automatización, Datos e IA">
+  <meta name="twitter:description" content="Herramientas de automatización financiera, análisis de datos e IA aplicada.">
+  <meta name="twitter:image" content="https://esteban2507.github.io/portfolio/img/esteban-portrait.webp">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="stylesheet" href="Estilo.css">
   <script type="application/ld+json">
@@ -26,11 +25,10 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Esteban Gabrielloni",
-    "jobTitle": "ITP Associate Ssr – Controls & Approvals",
     "url": "https://esteban2507.github.io/portfolio/",
-    "image": "https://esteban2507.github.io/portfolio/img/perfil.jpg",
+    "image": "https://esteban2507.github.io/portfolio/img/esteban-portrait.webp",
     "sameAs": ["https://www.linkedin.com/in/egabrielloni", "https://github.com/Esteban2507"],
-    "knowsAbout": ["Finance operations", "Payment controls", "Invoice reconciliation", "Process automation", "Power BI", "Power Automate", "Copilot Studio"]
+    "knowsAbout": ["Automatización financiera", "Controles de pago", "Power BI", "Power Automate", "Copilot Studio", "Python", "VBA"]
   }
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0D4EQQWC4"></script>
@@ -41,328 +39,489 @@
     gtag('config', 'G-D0D4EQQWC4');
   </script>
   <script defer src="portfolio.js"></script>
-  <script defer src="guestbook.js"></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#principal">Skip to main content</a>
+  <a class="skip-link" href="#proyectos">Ir a los proyectos</a>
+
   <header class="site-header">
     <div class="shell masthead">
-      <a class="brand" href="#top" aria-label="Esteban Gabrielloni, home">
+      <a class="brand" href="#top" aria-label="Esteban G., inicio">
         <span class="brand-mark" aria-hidden="true">EG</span>
         <span>Esteban G.</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        Menu <span class="nav-chevron" aria-hidden="true"></span>
+        Menú <span class="nav-chevron" aria-hidden="true"></span>
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
         <ul>
-          <li><a href="#proyectos">Work</a></li>
-          <li><a href="#sobre-mi">About</a></li>
-          <li><a href="#habilidades">Toolbox</a></li>
-          <li><a href="#contacto">Contact</a></li>
-          <li><a class="nav-social" href="https://www.linkedin.com/in/egabrielloni">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="principal" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="shell hero-inner">
-        <div class="hero-copy">
-          <p class="hero-kicker">FINANCE <span aria-hidden="true">·</span> AUTOMATION <span aria-hidden="true">·</span> AI</p>
-          <h1 id="hero-title">Finance Automation &amp; AI</h1>
-          <p class="hero-intro">I turn manual finance processes into automated workflows that strengthen controls, surface exceptions and save time.</p>
+    <!-- Hero Bento compacto (work-first) -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="shell hero-bento">
+        <div class="bento-tile hero-main">
+          <div>
+            <p class="hero-kicker">Product builder en finanzas, datos e IA</p>
+            <h1 id="hero-title">Construyo herramientas prácticas de automatización, datos e IA aplicada.</h1>
+            <p class="hero-intro">Flujos, tableros y utilidades pensadas para ordenar información, detectar desvíos a tiempo y simplificar el trabajo diario.</p>
+          </div>
           <div class="hero-actions">
-            <a class="button button--primary" href="#proyectos">View Projects <span aria-hidden="true">↓</span></a>
-            <a class="button button--outline" href="#sobre-mi">About Me</a>
+            <a class="button button--primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↓</span></a>
+            <a class="button button--secondary" href="#sobre-mi">Sobre mí</a>
           </div>
-          <ul class="hero-links" aria-label="Professional profiles">
-            <li><a href="https://www.linkedin.com/in/egabrielloni">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a></li>
-            <li><a href="https://github.com/Esteban2507">GitHub <span class="external-arrow" aria-hidden="true"></span></a></li>
-          </ul>
         </div>
-        <div class="hero-lines" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </div>
-      </div>
-    </section>
 
-    <section class="impact" aria-labelledby="impact-title">
-      <div class="shell impact-inner">
-        <h2 id="impact-title">Impact</h2>
-        <p class="impact-number"><span aria-hidden="true">~60%</span><span class="visually-hidden">Approximately 60 percent</span></p>
-        <div class="impact-copy">
-          <p class="impact-label">less time spent on payment checks</p>
-          <p>Estimated reduction in the time I spent on payment checks that previously relied on visual comparison.</p>
-        </div>
-        <a class="text-link" href="pages/Proyecto1.html">Read the payment control case <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
-    <section class="section section--tint" aria-labelledby="capabilities-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="capabilities-title">What I Do</h2>
-        </div>
-        <ul class="capabilities">
-          <li class="capability tone-automation">
-            <h3>Financial Process Automation</h3>
-            <p>Automate repetitive steps in financial controls, report preparation and reconciliations.</p>
-          </li>
-          <li class="capability tone-data">
-            <h3>Data &amp; Analytics</h3>
-            <p>Turn operational data into comparisons, exception lists and tools for decisions.</p>
-          </li>
-          <li class="capability tone-controls">
-            <h3>Controls &amp; Process Improvement</h3>
-            <p>Define consistent checks and make it easier for people to review the cases that need attention.</p>
-          </li>
-          <li class="capability tone-ai">
-            <h3>AI for Finance</h3>
-            <p>Use Copilot and conversational agents to guide and coordinate financial workflows.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" id="proyectos" aria-labelledby="featured-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="featured-title">Featured Projects</h2>
-        </div>
-        <article class="feature feature--primary tone-controls">
-          <div class="feature-copy">
-            <span class="tag">Finance Controls</span>
-            <h3>Payment Control Automation</h3>
-            <p>Payment checks relied on visual comparisons across reports. I built a control that applies the same rules across sources and brings differences into one view for review.</p>
-            <p class="feature-result"><strong>~60% less time</strong> on the payment checks I previously performed visually.</p>
-            <ul class="tech-list" aria-label="Technologies">
-              <li>Power BI</li><li>Power Query</li><li>DAX</li>
+        <aside class="hero-aside" aria-label="Resumen del portafolio">
+          <div class="bento-tile hero-tile-focus">
+            <span class="tile-label">Qué vas a encontrar</span>
+            <p>Casos reales anonimizados, tableros de control y demos interactivas listas para probar.</p>
+            <ul class="hero-pills" aria-label="Tecnologías frecuentes">
+              <li>Power BI</li>
+              <li>Excel / VBA</li>
+              <li>Python</li>
+              <li>Copilot Studio</li>
+              <li>JavaScript</li>
             </ul>
-            <a class="text-link" href="pages/Proyecto1.html">Read the payment control case <span aria-hidden="true">→</span></a>
           </div>
-          <figure class="control-flow">
-            <figcaption>Payment check workflow</figcaption>
-            <div class="flow-sources">
-              <span>Invoice records</span><span>ERP reports</span>
+          <div class="bento-tile hero-tile-index">
+            <span class="tile-label">Archivo de trabajo</span>
+            <div>
+              <strong>11 proyectos construidos</strong>
+              <span>Elegí una categoría abajo o abrí cualquier tarjeta para ver el flujo completo.</span>
             </div>
-            <ol>
-              <li><strong>Compare key fields</strong><span>Payee, document details, currency and amount</span></li>
-              <li><strong>Flag discrepancies</strong><span>Route exceptions to a reviewer</span></li>
-            </ol>
-            <p>Conceptual diagram</p>
-          </figure>
-        </article>
-        <div class="feature-pair">
-          <article class="feature tone-ai">
-            <div class="feature-copy">
-              <span class="tag">Artificial Intelligence</span>
-              <h3>Invoice Reconciliation Agent</h3>
-              <p>I built a conversational agent that coordinates report preparation and reconciliation. The team can review recorded matches and exceptions before deciding on approvals.</p>
-              <ul class="tech-list" aria-label="Technologies">
-                <li>Copilot Studio</li><li>Power Automate</li><li>SharePoint</li>
-              </ul>
-              <a class="text-link" href="pages/agente-conciliacion-facturas-detalle.html">Read the agent case <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-          <article class="feature tone-automation">
-            <div class="feature-copy">
-              <span class="tag">Automation</span>
-              <h3>Accounting Validation with VBA</h3>
-              <p>I automated repetitive report comparisons in Excel so the same validation rules run consistently and reviewers can investigate differences.</p>
-              <ul class="tech-list" aria-label="Technologies">
-                <li>Excel</li><li>VBA</li>
-              </ul>
-              <a class="text-link" href="pages/Proyecto3.html">Read the accounting validation case <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-        </div>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <section class="section section--tint" id="library" aria-labelledby="library-title">
+    <!-- Sección principal: Bento Grid de Proyectos -->
+    <section class="section" id="proyectos" aria-labelledby="proyectos-title">
       <div class="shell">
-        <div class="section-heading">
-          <h2 id="library-title">Project Library</h2>
-          <p>Dashboards, data projects and interactive demos.</p>
+        <div class="section-header">
+          <div>
+            <h2 id="proyectos-title">Proyectos</h2>
+            <p>Qué hace cada solución, qué problema resuelve y cómo funciona por dentro.</p>
+          </div>
         </div>
-        <div class="library-grid">
-          <article class="library-card tone-data">
-            <span class="tag">Data &amp; Analytics</span>
-            <h3>Operations KPIs</h3>
-            <p>A single view of operational indicators to help teams track performance.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Power BI</li><li>DAX</li></ul>
-            <a class="text-link" href="pages/Proyecto2.html">View the KPI project <span aria-hidden="true">→</span></a>
+
+        <div class="projects-toolbar">
+          <div class="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">
+              Todos <span class="filter-count">(11)</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="automatizacion-bi" aria-pressed="false">
+              Automatización y BI
+            </button>
+            <button class="filter-btn" type="button" data-filter="ia-agentes" aria-pressed="false">
+              IA y Agentes
+            </button>
+            <button class="filter-btn" type="button" data-filter="apps-demos" aria-pressed="false">
+              Apps y Demos
+            </button>
+          </div>
+          <p class="projects-status" id="projects-status" aria-live="polite">11 proyectos</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. Control de pagos automatizado -->
+          <article class="project-card" data-categories="automatizacion-bi">
+            <div class="project-card__top">
+              <span class="project-tag tone-automatizacion">Automatización y BI</span>
+              <span class="project-kind">Caso real</span>
+            </div>
+            <h3>Control de pagos automatizado</h3>
+            <p class="project-card__desc">Cruza pagos y respaldos en Power BI para detectar desvíos antes de aprobar.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>Power BI</li>
+              <li>Power Query</li>
+              <li>DAX</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="control-pagos">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/Proyecto1.html">Ficha</a>
+            </div>
           </article>
-          <article class="library-card tone-controls">
-            <span class="tag">Finance Controls</span>
-            <h3>Invoice Control Dashboard</h3>
-            <p>Checks invoice data across two sources and makes differences easier to find.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Power BI</li><li>DAX</li><li>Data modeling</li></ul>
-            <a class="text-link" href="pages/Proyecto5.html">View the invoice control project <span aria-hidden="true">→</span></a>
+
+          <!-- 2. Agente de conciliación de facturas -->
+          <article class="project-card" data-categories="ia-agentes">
+            <div class="project-card__top">
+              <span class="project-tag tone-ia">IA y Agentes</span>
+              <span class="project-kind">Caso real</span>
+            </div>
+            <h3>Agente de conciliación de facturas</h3>
+            <p class="project-card__desc">Coordina reportes y cruces automáticos desde un chat para revisar excepciones.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>Copilot Studio</li>
+              <li>Power Automate</li>
+              <li>Office Scripts</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="agente-conciliacion">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/agente-conciliacion-facturas-detalle.html">Ficha</a>
+            </div>
           </article>
-          <article class="library-card tone-ai">
-            <span class="tag">Artificial Intelligence</span>
-            <h3>AI Invoice Auditor</h3>
-            <p>A demo that extracts fields from sample invoice text and checks formats, totals and duplicates.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Generative AI</li><li>React</li></ul>
-            <a class="text-link" href="pages/auditor-facturas-detalle.html">View the invoice auditor demo <span aria-hidden="true">→</span></a>
+
+          <!-- 3. Validación contable con VBA -->
+          <article class="project-card" data-categories="automatizacion-bi">
+            <div class="project-card__top">
+              <span class="project-tag tone-automatizacion">Automatización y BI</span>
+              <span class="project-kind">Caso real</span>
+            </div>
+            <h3>Validación contable con VBA</h3>
+            <p class="project-card__desc">Macros en Excel que limpian reportes y aplican controles contables repetibles.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>Excel</li>
+              <li>VBA</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="validacion-vba">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/Proyecto3.html">Ficha</a>
+            </div>
           </article>
-          <article class="library-card tone-ai">
-            <span class="tag">Artificial Intelligence</span>
-            <h3>Data Explorer with AI</h3>
-            <p>Ask questions in Spanish about a CSV or Excel file and get visual summaries.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Generative AI</li><li>React</li><li>Chart.js</li></ul>
-            <a class="text-link" href="pages/explorador-datos-detalle.html">View the data explorer demo <span aria-hidden="true">→</span></a>
+
+          <!-- 4. KPIs de operaciones -->
+          <article class="project-card" data-categories="automatizacion-bi">
+            <div class="project-card__top">
+              <span class="project-tag tone-data">Automatización y BI</span>
+              <span class="project-kind">Tablero BI</span>
+            </div>
+            <h3>KPIs de operaciones</h3>
+            <p class="project-card__desc">Centraliza indicadores de recepción de facturas para seguir desvíos por etapa.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>Power BI</li>
+              <li>Power Query</li>
+              <li>DAX</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="kpis-operaciones">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/Proyecto2.html">Ficha</a>
+            </div>
           </article>
-          <article class="library-card tone-improvement">
-            <span class="tag">Process Improvement</span>
-            <h3>Executive Report Generator</h3>
-            <p>A demo that turns sample input into a draft executive summary for review.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Generative AI</li><li>React</li></ul>
-            <a class="text-link" href="pages/generador-reportes-detalle.html">View the report generator demo <span aria-hidden="true">→</span></a>
+
+          <!-- 5. Tablero de control de facturas -->
+          <article class="project-card" data-categories="automatizacion-bi">
+            <div class="project-card__top">
+              <span class="project-tag tone-data">Automatización y BI</span>
+              <span class="project-kind">Caso real</span>
+            </div>
+            <h3>Tablero de control de facturas</h3>
+            <p class="project-card__desc">Valida facturas entre dos sistemas para evitar faltantes o diferencias de monto.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>Power BI</li>
+              <li>DAX</li>
+              <li>Modelado</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="tablero-facturas">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/Proyecto5.html">Ficha</a>
+            </div>
           </article>
-          <article class="library-card tone-data">
-            <span class="tag">Data &amp; Analytics</span>
-            <h3>Sales Analysis</h3>
-            <p>Explores sales across regions and product lines with Python visualizations.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Python</li><li>pandas</li><li>Matplotlib</li></ul>
-            <a class="text-link" href="pages/Proyecto4.html">View the sales analysis project <span aria-hidden="true">→</span></a>
+
+          <!-- 6. Auditor de facturas con IA -->
+          <article class="project-card" data-categories="ia-agentes apps-demos">
+            <div class="project-card__top">
+              <span class="project-tag tone-ia">IA y Agentes</span>
+              <span class="project-kind">Demo en vivo</span>
+            </div>
+            <h3>Auditor de facturas con IA</h3>
+            <p class="project-card__desc">Extrae datos de texto libre y valida CUIT, sumas y duplicados al instante.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>IA Generativa</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="auditor-ia">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/auditor-facturas.html">Probar demo →</a>
+            </div>
           </article>
-          <article class="library-card tone-automation">
-            <span class="tag">Automation</span>
-            <h3>Translation API</h3>
-            <p>A Flask web interface that translates text between languages.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>Python</li><li>Flask</li><li>googletrans</li></ul>
-            <a class="text-link" href="pages/Proyecto6.html">View the translation API project <span aria-hidden="true">→</span></a>
+
+          <!-- 7. Explorador de datos con IA -->
+          <article class="project-card" data-categories="ia-agentes apps-demos">
+            <div class="project-card__top">
+              <span class="project-tag tone-ia">IA y Agentes</span>
+              <span class="project-kind">Demo en vivo</span>
+            </div>
+            <h3>Explorador de datos con IA</h3>
+            <p class="project-card__desc">Responde preguntas en español sobre archivos CSV o Excel con gráficos.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>React</li>
+              <li>Chart.js</li>
+              <li>SheetJS</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="explorador-ia">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/explorador-datos.html">Probar demo →</a>
+            </div>
           </article>
-          <article class="library-card tone-automation">
-            <span class="tag">Web App</span>
+
+          <!-- 8. Generador de reportes ejecutivos -->
+          <article class="project-card" data-categories="ia-agentes apps-demos">
+            <div class="project-card__top">
+              <span class="project-tag tone-ia">IA y Agentes</span>
+              <span class="project-kind">Demo en vivo</span>
+            </div>
+            <h3>Generador de reportes ejecutivos</h3>
+            <p class="project-card__desc">Convierte notas y cifras sueltas en un borrador ejecutivo listo para editar.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>IA Generativa</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="generador-reportes">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/generador-reportes.html">Probar demo →</a>
+            </div>
+          </article>
+
+          <!-- 9. Análisis de ventas con Python -->
+          <article class="project-card" data-categories="automatizacion-bi">
+            <div class="project-card__top">
+              <span class="project-tag tone-data">Automatización y BI</span>
+              <span class="project-kind">Análisis</span>
+            </div>
+            <h3>Análisis de ventas con Python</h3>
+            <p class="project-card__desc">Analiza exportaciones CSV con pandas para detectar tendencias por producto y región.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>Seaborn</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="analisis-ventas">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/Proyecto4.html">Ficha</a>
+            </div>
+          </article>
+
+          <!-- 10. API de traducción -->
+          <article class="project-card" data-categories="apps-demos">
+            <div class="project-card__top">
+              <span class="project-tag tone-apps">Apps y Demos</span>
+              <span class="project-kind">App local</span>
+            </div>
+            <h3>API de traducción</h3>
+            <p class="project-card__desc">Interfaz web ligera en Flask para traducir textos entre idiomas en Python.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>googletrans</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="api-traduccion">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="pages/Proyecto6.html">Ficha</a>
+            </div>
+          </article>
+
+          <!-- 11. Spendly -->
+          <article class="project-card" data-categories="apps-demos">
+            <div class="project-card__top">
+              <span class="project-tag tone-apps">Apps y Demos</span>
+              <span class="project-kind">PWA instalable</span>
+            </div>
             <h3>Spendly</h3>
-            <p>An installable personal finance app that tracks budgets, scans receipts and flags recurring expenses.</p>
-            <ul class="tech-list" aria-label="Technologies"><li>JavaScript</li><li>PWA</li><li>IndexedDB</li></ul>
-            <a class="text-link" href="pages/spendly-detalle.html">View the Spendly app <span aria-hidden="true">→</span></a>
+            <p class="project-card__desc">App instalable sin servidor para presupuestos, escaneo de tickets y gastos fijos.</p>
+            <ul class="tech-list" aria-label="Stack">
+              <li>JavaScript</li>
+              <li>PWA</li>
+              <li>IndexedDB</li>
+            </ul>
+            <div class="project-card__actions">
+              <button class="card-action-btn" type="button" data-project="spendly">
+                Ver flujo <span class="card-arrow" aria-hidden="true">→</span>
+              </button>
+              <a class="card-direct-link" href="https://github.com/Esteban2507/spendly" target="_blank" rel="noopener noreferrer">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--navy" aria-labelledby="method-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="method-title">How I Build Solutions</h2>
-          <p>I start with the work people do, where errors can enter and which decisions require judgment.</p>
-        </div>
-        <ol class="method-steps">
-          <li><h3>Understand</h3><p>Map the process, pain points and risks.</p></li>
-          <li><h3>Simplify</h3><p>Reduce steps and define the business rules.</p></li>
-          <li><h3>Automate</h3><p>Build the workflow with data, automation and AI where useful.</p></li>
-          <li><h3>Control</h3><p>Flag exceptions and keep people in charge of decisions.</p></li>
-          <li><h3>Measure</h3><p>Track time saved, errors prevented and changes in the process.</p></li>
-        </ol>
-      </div>
-    </section>
+    <!-- Bento compacto de Proceso y Herramientas -->
+    <section class="section" id="enfoque" aria-labelledby="enfoque-title">
+      <div class="shell bento-duo">
+        <article class="bento-tile bento-panel">
+          <h2 id="enfoque-title">Cómo abordo cada solución</h2>
+          <p class="bento-panel__intro">Primero entiendo dónde se traba el proceso; recién después elijo la herramienta.</p>
+          <ol class="process-grid">
+            <li>
+              <h3>Entender</h3>
+              <p>Mapear el flujo real y dónde aparecen errores.</p>
+            </li>
+            <li>
+              <h3>Simplificar</h3>
+              <p>Ordenar fuentes y definir reglas claras.</p>
+            </li>
+            <li>
+              <h3>Automatizar</h3>
+              <p>Usar BI, macros, Python o IA donde sume valor.</p>
+            </li>
+            <li>
+              <h3>Revisar</h3>
+              <p>Dejar excepciones listas para decisión humana.</p>
+            </li>
+          </ol>
+        </article>
 
-    <section class="section" id="habilidades" aria-labelledby="toolbox-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="toolbox-title">Toolbox</h2>
-        </div>
-        <div class="toolbox">
-          <article class="toolbox-group tone-data">
-            <h3>Data &amp; Visualization</h3>
-            <ul><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Excel</li></ul>
-          </article>
-          <article class="toolbox-group tone-automation">
-            <h3>Automation</h3>
-            <ul><li>Python</li><li>Power Automate</li><li>Office Scripts</li></ul>
-          </article>
-          <article class="toolbox-group tone-ai">
-            <h3>Artificial Intelligence</h3>
-            <ul><li>Microsoft Copilot</li><li>Copilot Studio</li><li>Generative AI</li></ul>
-          </article>
-          <article class="toolbox-group tone-controls">
-            <h3>Business</h3>
-            <ul><li>Finance Operations</li><li>Payment Controls</li><li>Reconciliations</li><li>Process Improvement</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--tint" id="sobre-mi" aria-labelledby="about-title">
-      <div class="shell about-layout">
-        <div class="about-copy">
-          <div class="section-heading">
-            <p class="eyebrow">About Me</p>
-            <h2 id="about-title">Finance professional turned automation builder.</h2>
+        <article class="bento-tile bento-panel" aria-labelledby="tools-title">
+          <h2 id="tools-title">Herramientas</h2>
+          <p class="bento-panel__intro">El stack que combino según el problema.</p>
+          <div class="tools-matrix">
+            <div class="tool-row">
+              <h3>Datos y BI</h3>
+              <ul>
+                <li>Power BI</li>
+                <li>Power Query</li>
+                <li>DAX</li>
+                <li>Excel</li>
+                <li>Python (pandas)</li>
+              </ul>
+            </div>
+            <div class="tool-row">
+              <h3>Automatización</h3>
+              <ul>
+                <li>VBA</li>
+                <li>Power Automate</li>
+                <li>Office Scripts</li>
+                <li>Flask</li>
+              </ul>
+            </div>
+            <div class="tool-row">
+              <h3>IA y Web</h3>
+              <ul>
+                <li>Copilot Studio</li>
+                <li>APIs de IA Generativa</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>PWA / IndexedDB</li>
+              </ul>
+            </div>
           </div>
-          <p>I’m Esteban Gabrielloni. Working in finance operations and payment controls showed me how much critical work depended on repetitive, manual checks. I began building tools to apply those checks consistently and help reviewers find the differences that matter.</p>
-          <p>Today I work as an <strong>ITP Associate Ssr – Controls &amp; Approvals</strong>, combining finance operations with analytics, process automation and AI. My training includes IA Forward.</p>
-          <a class="text-link" href="https://esteban2507.github.io/CV-Esteban/en_version.html">View my CV <span class="external-arrow" aria-hidden="true"></span></a>
-        </div>
-        <img class="about-portrait" src="img/esteban-portrait.webp" width="480" height="480" alt="Portrait of Esteban Gabrielloni" loading="lazy" decoding="async">
+        </article>
       </div>
     </section>
 
-    <section class="section" id="experiencia" aria-labelledby="journey-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="journey-title">Professional Journey</h2>
-          <p>My goal is to grow into a Process Specialist role.</p>
-        </div>
-        <ol class="journey">
-          <li>Finance Operations</li>
-          <li>Controls &amp; Approvals</li>
-          <li>Data Analytics</li>
-          <li>Process Automation</li>
-          <li>AI for Finance</li>
-        </ol>
-      </div>
-    </section>
+    <!-- Bento de Sobre mí y Contacto -->
+    <section class="section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="shell about-bento">
+        <article class="bento-tile about-tile">
+          <img class="about-portrait" src="img/esteban-portrait.webp" width="480" height="480" alt="Retrato de Esteban Gabrielloni" loading="lazy" decoding="async">
+          <div class="about-copy">
+            <h2 id="about-title">Hola, soy Esteban.</h2>
+            <p>Trabajo en operaciones y controles financieros. Al ver cuánto tiempo se iba en comparar planillas a mano, empecé a construir herramientas para hacerlo más claro y confiable.</p>
+            <p>Disfruto armar soluciones simples —desde un tablero o una macro hasta una app web o un agente con IA— que ordenen el trabajo sin complicarlo.</p>
+          </div>
+        </article>
 
-    <section class="contact section--navy" id="contacto" aria-labelledby="contact-title">
-      <div class="shell contact-inner">
-        <div class="contact-heading">
-          <h2 id="contact-title">Contact</h2>
+        <aside class="bento-tile contact-tile" id="contacto" aria-labelledby="contact-title">
+          <div>
+            <h2 id="contact-title">Contacto</h2>
+            <p>Si querés charlar sobre algún proyecto o idea, escribime por acá.</p>
+          </div>
           <address class="contact-links">
-            <a href="mailto:egabrielloni@yahoo.com.ar">Email</a>
-            <a href="https://www.linkedin.com/in/egabrielloni">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
-            <a href="https://github.com/Esteban2507">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
-            <a href="https://esteban2507.github.io/CV-Esteban/en_version.html">View CV <span class="external-arrow" aria-hidden="true"></span></a>
+            <a class="contact-link" href="mailto:egabrielloni@yahoo.com.ar">
+              <span>Email</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/egabrielloni" target="_blank" rel="noopener noreferrer">
+              <span>LinkedIn</span>
+              <span class="external-arrow" aria-hidden="true"></span>
+            </a>
+            <a class="contact-link" href="https://github.com/Esteban2507" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span>
+              <span class="external-arrow" aria-hidden="true"></span>
+            </a>
+            <a class="contact-link" href="https://esteban2507.github.io/CV-Esteban/" target="_blank" rel="noopener noreferrer">
+              <span>Ver CV</span>
+              <span class="external-arrow" aria-hidden="true"></span>
+            </a>
           </address>
-        </div>
-        <details class="guestbook" id="firmas">
-          <summary>Guestbook</summary>
-          <div class="guestbook-content">
-            <p>Messages are saved in this browser. Other visitors can’t see them, and they aren’t sent to Esteban.</p>
-            <noscript><p>Enable JavaScript to use the guestbook.</p></noscript>
-            <form id="guestbook-form">
-              <label for="gb-name">Name or alias</label>
-              <input id="gb-name" type="text" maxlength="100" required>
-              <label for="gb-message">Message</label>
-              <textarea id="gb-message" rows="3" maxlength="800" required></textarea>
-              <label for="gb-sentiment">How was your visit?</label>
-              <select id="gb-sentiment">
-                <option value="🚀 Excelente">Excellent</option>
-                <option value="✨ Muy Bueno" selected>Very good</option>
-                <option value="👍 Bueno">Good</option>
-                <option value="🤔 Interesante">Interesting</option>
-              </select>
-              <button class="button button--primary" type="submit" disabled>Save message</button>
-              <p id="guestbook-status" role="status"></p>
-            </form>
-            <div class="signatures-list" id="signatures-list"></div>
-          </div>
-        </details>
+        </aside>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="shell">
-      <p class="site-credit" lang="es">© 2026 Portafolio <span aria-hidden="true">·</span> Desarrollado por <strong>Esteban Gabrielloni</strong></p>
+    <div class="shell site-footer__inner">
+      <p class="site-credit">© 2026 <strong>Esteban Gabrielloni</strong></p>
+      <p class="site-credit">Automatización financiera, datos e IA aplicada</p>
     </div>
   </footer>
+
+  <!-- Modal de detalle del proyecto -->
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <div>
+        <div class="modal-header__meta">
+          <span class="project-tag" id="modal-tag"></span>
+          <span class="project-kind" id="modal-context"></span>
+        </div>
+        <h2 id="modal-title"></h2>
+        <p class="modal-subtitle" id="modal-subtitle"></p>
+      </div>
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar detalle">×</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="modal-grid">
+        <section class="modal-block" aria-label="Problema">
+          <h3>Qué resuelve</h3>
+          <p id="modal-problem"></p>
+        </section>
+        <section class="modal-block" aria-label="Solución">
+          <h3>Cómo se armó</h3>
+          <p id="modal-solution"></p>
+        </section>
+      </div>
+
+      <section class="modal-flow" aria-label="Flujo del proyecto">
+        <h3>Flujo paso a paso</h3>
+        <ol class="modal-flow-list" id="modal-flow"></ol>
+      </section>
+
+      <p class="modal-note" id="modal-note" hidden></p>
+
+      <div>
+        <h3 class="visually-hidden">Stack tecnológico</h3>
+        <ul class="tech-list" id="modal-stack" aria-label="Stack tecnológico"></ul>
+      </div>
+
+      <p class="modal-demo-note" id="modal-demo-note" hidden></p>
+    </div>
+
+    <div class="modal-footer">
+      <div class="modal-footer__links">
+        <a class="button button--primary" id="modal-primary-action" href="#proyectos" hidden></a>
+        <a class="button button--secondary" id="modal-detail-link" href="#proyectos">Ver ficha completa</a>
+      </div>
+      <button class="button button--ghost" type="button" data-close-modal>Cerrar</button>
+    </div>
+  </dialog>
 </body>
 </html>

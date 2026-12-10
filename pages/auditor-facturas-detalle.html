@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auditor de facturas con IA | Esteban Gabrielloni</title>
+  <meta name="description" content="Demo interactiva en español que extrae campos de texto de facturas y valida formato, totales y duplicados.">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://esteban2507.github.io/portfolio/pages/auditor-facturas-detalle.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Auditor de facturas con IA | Esteban Gabrielloni">
+  <meta property="og:description" content="Demo interactiva en español que extrae campos de texto de facturas y valida formato, totales y duplicados.">
+  <meta property="og:url" content="https://esteban2507.github.io/portfolio/pages/auditor-facturas-detalle.html">
+  <link rel="icon" href="../img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../Estilo.css">
+  <link rel="stylesheet" href="project-pages.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0D4EQQWC4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-D0D4EQQWC4');
+  </script>
+</head>
+<body class="project-page project-page--ai">
+  <a class="skip-link" href="#principal">Ir al contenido</a>
+
+  <header class="project-page__header">
+    <div class="shell project-page__navigation">
+      <a class="project-page__brand" href="../index.html">Esteban G.</a>
+      <nav aria-label="Navegación del proyecto">
+        <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal" tabindex="-1">
+    <div class="project-page__hero">
+      <div class="shell">
+        <div class="project-page__context">
+          <span class="project-page__category">IA y Demos</span>
+          <span>Prototipo interactivo</span>
+        </div>
+        <h1>Auditor de facturas con IA</h1>
+        <p>Una demo en español que extrae campos desde texto de factura y valida reglas contables en pantalla.</p>
+      </div>
+    </div>
+
+    <div class="shell project-page__body">
+      <article class="project-page__story" aria-label="Resumen del proyecto">
+        <section>
+          <h2>El problema</h2>
+          <p>
+            Cuando los datos de una factura llegan en texto sin estructura, verificar campos obligatorios,
+            formatos fiscales y sumas de ítems requiere revisión extra antes de cargar el comprobante.
+          </p>
+        </section>
+        <section>
+          <h2>Lo que construí</h2>
+          <p>
+            La aplicación usa el proveedor de IA seleccionado para extraer los datos del texto pegado. Luego,
+            JavaScript valida el formato de identificación fiscal, compara ítems contra el total y detecta
+            duplicados dentro de la sesión.
+          </p>
+        </section>
+        <section>
+          <h2>Tecnologías</h2>
+          <ul class="project-page__tools">
+            <li>React</li>
+            <li>JavaScript</li>
+            <li>APIs de IA Generativa</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Resultado</h2>
+          <p>
+            Muestra cada campo extraído junto al estado de las validaciones, permitiendo revisar alertas antes de
+            usar la información.
+          </p>
+        </section>
+      </article>
+
+      <figure class="project-page__figure">
+        <figcaption>Flujo de auditoría en la demo</figcaption>
+        <ol class="project-page__flow">
+          <li>
+            <div>
+              <strong>Pegar texto de ejemplo</strong>
+              <span>Ingresar una factura sintética o de prueba en la interfaz en español.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Extraer y validar</strong>
+              <span>La IA estructura los campos y JavaScript ejecuta los controles programados.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Revisar las alertas</strong>
+              <span>Inspeccionar el resultado de cada regla junto al texto original.</span>
+            </div>
+          </li>
+        </ol>
+      </figure>
+    </div>
+
+    <div class="shell project-page__continuation">
+      <section class="project-page__demo" aria-labelledby="demo-heading">
+        <h2 id="demo-heading">Probar la demo</h2>
+        <p id="demo-requirements">
+          La demo está en español y requiere una clave API del proveedor que elijas (Claude, Gemini o Groq).
+          El texto ingresado se envía al proveedor seleccionado; usá únicamente ejemplos sintéticos o públicos.
+        </p>
+        <a class="button button--primary" href="auditor-facturas.html" aria-describedby="demo-requirements">
+          Abrir demo interactiva <span aria-hidden="true">→</span>
+        </a>
+      </section>
+      <a class="project-page__back" href="../index.html#proyectos"><span aria-hidden="true">←</span> Volver a proyectos</a>
+    </div>
+  </main>
+
+  <footer class="project-page__footer">
+    <div class="shell project-page__footer-inner">
+      <nav aria-label="Enlaces de contacto">
+        <a href="mailto:egabrielloni@yahoo.com.ar">Email</a>
+        <a href="https://www.linkedin.com/in/egabrielloni" target="_blank" rel="noopener noreferrer">LinkedIn <span class="external-arrow" aria-hidden="true"></span></a>
+        <a href="https://github.com/Esteban2507" target="_blank" rel="noopener noreferrer">GitHub <span class="external-arrow" aria-hidden="true"></span></a>
+      </nav>
+      <p class="site-credit project-page__credit">
+        © 2026 Auditor de facturas con IA <span aria-hidden="true">·</span>
+        Desarrollado por <strong>Esteban Gabrielloni</strong>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

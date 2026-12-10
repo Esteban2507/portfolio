@@ -1,41 +1,35 @@
-# Esteban Gabrielloni · Finance Automation & AI
+# Esteban Gabrielloni · Automatización, Datos e IA
 
-Trabajo en controles y aprobaciones de pagos. Diseño flujos que aplican reglas de validación, señalan excepciones y reducen la revisión manual en procesos financieros.
+Portafolio modular ("work-first") centrado en proyectos reales, tableros de datos, agentes y herramientas prácticas con IA.
 
-[Portfolio](https://esteban2507.github.io/portfolio/) · [CV](https://esteban2507.github.io/CV-Esteban/) · [LinkedIn](https://www.linkedin.com/in/egabrielloni) · [English](README_EN.md)
+[Portafolio](https://esteban2507.github.io/portfolio/) · [CV](https://esteban2507.github.io/CV-Esteban/) · [LinkedIn](https://www.linkedin.com/in/egabrielloni) · [English](README_EN.md)
 
-## Casos destacados
+## Proyectos incluidos
 
-| Caso | Proceso y resultado |
-| --- | --- |
-| [Control de pagos](pages/Proyecto1.html) | Power BI, Power Query y DAX cruzan reportes y señalan diferencias. Las verificaciones que antes hacía de forma visual me llevaron aproximadamente un 60% menos de tiempo. |
-| [Agente de conciliación de facturas](pages/agente-conciliacion-facturas-detalle.html) | Un agente de Copilot Studio coordina la preparación de reportes y la conciliación. Los flujos registran las coincidencias y las excepciones para revisión humana. |
-| [Validación contable con VBA](pages/Proyecto3.html) | Excel y VBA aplican verificaciones repetibles al cruce de reportes y marcan diferencias para revisión. |
-
-Las fichas financieras describen el proceso con diagramas conceptuales. El agente es un caso de estudio anonimizado. La biblioteca de proyectos contiene otras fichas de datos, controles y automatización.
+- **Automatización y BI:** [Control de pagos automatizado](pages/Proyecto1.html) · [Validación contable con VBA](pages/Proyecto3.html) · [KPIs de operaciones](pages/Proyecto2.html) · [Tablero de control de facturas](pages/Proyecto5.html) · [Análisis de ventas con Python](pages/Proyecto4.html)
+- **IA y Agentes:** [Agente de conciliación de facturas](pages/agente-conciliacion-facturas-detalle.html) · [Auditor de facturas con IA](pages/auditor-facturas-detalle.html) · [Explorador de datos con IA](pages/explorador-datos-detalle.html) · [Generador de reportes ejecutivos](pages/generador-reportes-detalle.html)
+- **Apps y Demos:** [Spendly](pages/spendly-detalle.html) · [API de traducción](pages/Proyecto6.html)
 
 ## Demos interactivas
 
-Las tres demos tienen interfaz en español y usan una clave API del visitante. Al ejecutar una consulta, la información que ingreses se envía al proveedor de IA que elijas. Usá datos sintéticos o públicos.
+Las tres demos tienen interfaz en español y funcionan con una clave API del visitante (Claude, Gemini o Groq). Usá únicamente ejemplos sintéticos o públicos.
 
 | Proyecto | Ficha | Demo |
 | --- | --- | --- |
-| Explorador de Datos con IA | [Ficha](pages/explorador-datos-detalle.html) | [Abrir demo](pages/explorador-datos.html) |
-| Generador de Reportes Ejecutivos | [Ficha](pages/generador-reportes-detalle.html) | [Abrir demo](pages/generador-reportes.html) |
-| Auditor de Facturas con IA | [Ficha](pages/auditor-facturas-detalle.html) | [Abrir demo](pages/auditor-facturas.html) |
+| Auditor de facturas con IA | [Ficha](pages/auditor-facturas-detalle.html) | [Probar demo](pages/auditor-facturas.html) |
+| Explorador de datos con IA | [Ficha](pages/explorador-datos-detalle.html) | [Probar demo](pages/explorador-datos.html) |
+| Generador de reportes ejecutivos | [Ficha](pages/generador-reportes-detalle.html) | [Probar demo](pages/generador-reportes.html) |
 
 ## Desarrollo local
 
-La portada y las fichas usan HTML, CSS y JavaScript nativo. GitHub Pages sirve los archivos estáticos directamente. Las demos de IA cargan sus dependencias desde una CDN.
+La portada y las fichas usan HTML, CSS y JavaScript nativo sin dependencias de compilación. GitHub Pages sirve los archivos estáticos directamente.
 
 ```sh
-python3 -m http.server 8000
+python -m http.server 8000
 ```
 
-Abrí `http://localhost:8000/` para recorrer el sitio. El libro de firmas de Contact guarda los mensajes en el navegador con `localStorage`.
+Abrí `http://localhost:8000/` para recorrer el sitio.
 
-- `index.html` y `Estilo.css` definen la portada y sus estilos compartidos.
-- `pages/` contiene las fichas de proyectos y las demos.
-- `guestbook.js` administra el libro de firmas local.
-- `carrusel.html` conserva la vista alternativa de proyectos.
+- `index.html`, `Estilo.css` y `portfolio.js` definen la portada tipo Bento Grid, los filtros rápidos por categoría y el modal de flujo.
+- `pages/` contiene las fichas individuales, estilos dedicados (`project-pages.css`) y las demos interactivas.
 - `sitemap.xml` y `robots.txt` definen las rutas públicas para buscadores.
